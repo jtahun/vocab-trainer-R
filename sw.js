@@ -1,4 +1,4 @@
-const CACHE = 'vocab-json-v7.010'; // смени версию, чтобы sw обновился
+const CACHE = 'vocab-json-v7.011'; // смени версию, чтобы sw обновился
 const ASSETS = [
   './',
   './index.html',
